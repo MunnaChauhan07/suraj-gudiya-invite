@@ -565,3 +565,16 @@
   </script>
 </body>
 </html>
+<script>
+  (function () {
+    const params = new URLSearchParams(window.location.search);
+    const guest = (params.get('to') || '').trim();
+    if (!guest) return;
+
+    const blessingEl = document.querySelector('.blessing');
+    if (blessingEl) {
+      blessingEl.textContent = `Shree Ganeshaya Namah • Warmly Invited: ${guest}`;
+    }
+    document.title = `${guest} — suraj & Gudiya Wedding Invitation`;
+  })();
+</script>
