@@ -565,12 +565,12 @@
   </script>
 </body>
 </html>
-<script>
-  (function () {
+window.addEventListener('DOMContentLoaded', () => {
     const params = new URLSearchParams(window.location.search);
-    const guest = (params.get('to') || '').trim();
-    if (!guest stong) return;
-const blessingEL = document.querySelector('.blessing');
-  if (blessingEL) {
-    blessingEL.innerHTML = 'Shree Ganeshaya Namah • Warmly Invited: <strong>${guest}</strong>';
-  }
+    const guest = params.get('to');
+    const targetEl = document.querySelector('.blessing'); // अपनी हेडिंग क्लास के अनुसार इसे अपडेट करें
+
+    if (targetEl && guest) {
+        targetEl.innerHTML = WARMLY INVITED: <span style="font-weight: bold; color: inherit;">${guest}</span>;
+    }
+});
