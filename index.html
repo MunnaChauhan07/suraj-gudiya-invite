@@ -573,4 +573,11 @@ window.addEventListener('DOMContentLoaded', () => {
     if (targetEl && guest) {
         targetEl.innerHTML = WARMLY INVITED: <span style="font-weight: bold; color: inherit;">${guest}</span>;
     }
-});
+});const params = new URLSearchParams(window.location.search);
+const guestName = params.get('to');
+if (guestName) {
+  const target = document.getElementById('target');
+  if (target) {
+    target.textContent = guestName;
+  }
+}
